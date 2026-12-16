@@ -1,0 +1,7 @@
+{
+ "_note": "Dates des tours (heure de Paris). La loi interdit de publier ou diffuser des sondages la veille et le jour du scrutin. Le site masque les sondages du vendredi 00h (vote du samedi outre-mer) au dimanche 20h. Vérifier les dates officielles et corriger ici si besoin.",
+ "tours": [
+  {"nom": "premier tour", "date": "2027-04-18"},
+  {"nom": "second tour", "date": "2027-05-02"}
+ ]
+}

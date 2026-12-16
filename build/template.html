@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sondages présidentielle 2027 : la moyenne des sondages</title>
+<meta name="description" content="Moyenne des sondages de l'élection présidentielle 2027, configuration par configuration, sur les 30 derniers jours. Mise à jour automatique chaque jour, site indépendant et neutre.">
+<meta property="og:title" content="Sondages présidentielle 2027 : la moyenne des sondages">
+<meta property="og:description" content="La moyenne des sondages des 30 derniers jours, pour chaque hypothèse de candidats.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect x=%221%22 y=%229%22 width=%223%22 height=%226%22 fill=%22%2316181b%22/%3E%3Crect x=%226.5%22 y=%225%22 width=%223%22 height=%2210%22 fill=%22%2316181b%22/%3E%3Crect x=%2212%22 y=%221%22 width=%223%22 height=%2214%22 fill=%22%23ff4f00%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141517);--ink:light-dark(#16181b,#eceef1);--mute:light-dark(#5c636e,#a2a8b2);--line:light-dark(#e2e4e8,#2a2d32);--panel:light-dark(#f3f4f6,#1c1e21);--track:light-dark(#ecedf0,#26292e);--acc:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:32px 0 10px}
+header h1{font-size:clamp(28px,4.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:600}
+header p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.seg{display:flex;background:var(--panel);border-radius:999px;padding:3px;width:max-content}
+.seg button{border:0;background:none;min-height:38px;padding:0 14px;border-radius:999px;cursor:pointer;font-size:15px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:500;box-shadow:0 1px 2px #0002}
+.fbtn{margin-left:auto;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;font-weight:500}
+.fbtn svg{width:16px;height:16px}
+.fbtn i{font-style:normal;font-size:12px;background:var(--acc);color:#fff;border-radius:999px;padding:0 7px}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{padding:26px 0 10px}
+.k{font-size:13px;color:var(--mute)}
+h2{font-size:clamp(24px,3.6vw,32px);line-height:1.15;letter-spacing:-.015em;margin:6px 0;font-weight:600}
+.meta{color:var(--mute);font-size:15px;margin:0}
+details{margin-top:14px;font-size:14px;color:var(--mute)}
+summary{cursor:pointer;width:max-content;max-width:100%}
+details p{margin:6px 0 0}
+.polls{margin:8px 0 0;padding:0;list-style:none}.polls li{padding:6px 0;border-top:1px solid var(--line)}.polls a{color:inherit}
+.ban{padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-top:20px}.ban h2{margin:0 0 8px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.nav button{border:1px solid var(--line);background:var(--bg);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer;font-size:14px;color:var(--mute)}
+.nav button:disabled{opacity:.35;cursor:default}
+.rank{display:grid;gap:14px;margin-top:24px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:14px}
+.ph{width:52px;height:52px;border-radius:50%;object-fit:cover;display:grid;place-items:center;font-weight:600;color:#fff;border:3px solid var(--pc)}
+.who{display:grid;gap:5px}
+.nm{font-weight:600;line-height:1.2}
+.pt{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--pc);flex:none}
+.track{height:7px;border-radius:4px;background:var(--track);overflow:hidden}
+.track i{display:block;height:100%;background:var(--pc)}
+.pc{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.eq{font-size:11px;color:var(--mute);font-weight:500;margin-left:6px}
+.duel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:26px}
+.side{display:grid;justify-items:center;text-align:center;gap:6px}
+.side .ph{width:88px;height:88px;font-size:26px}
+.side .pc{font-size:38px}
+.split{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:18px}
+.split i{display:block;height:100%}
+footer{padding:28px 20px 50px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);margin-top:36px}
+footer p{margin:6px 0;max-width:72ch}
+footer a{color:inherit}
+.scrim{position:fixed;inset:0;background:#0006;z-index:20;display:none}
+.sheet{position:fixed;z-index:21;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);display:none;flex-direction:column;box-shadow:-8px 0 30px #0003}
+.open .scrim{display:block}.open .sheet{display:flex}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line)}
+.sh h3{margin:0;font-size:18px;font-weight:600}
+.x{border:0;background:none;min-width:44px;min-height:44px;font-size:26px;cursor:pointer;color:var(--mute)}
+.sb{overflow:auto;padding:4px 18px 24px}
+.grp{padding:14px 0;border-bottom:1px solid var(--line)}
+.grp:last-child{border-bottom:0}
+.lab{font-size:13px;color:var(--mute);margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+.reset{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:13px;padding:0}
+select{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:14px;min-height:38px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+.chip[data-s="1"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[data-s="2"]{text-decoration:line-through;color:var(--mute);background:var(--panel)}
+.hint{font-size:12px;color:var(--mute);margin:8px 0 0}
+.cfgs{display:grid;gap:6px}
+.cfg{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;cursor:pointer;display:grid;gap:2px}
+.cfg b{font-weight:500;font-size:15px;line-height:1.3}
+.cfg span{font-size:12px;color:var(--mute)}
+.cfg[aria-current=true]{border-color:var(--acc);box-shadow:inset 3px 0 0 var(--acc)}
+.empty{color:var(--mute);font-size:14px}
+@media(max-width:600px){.row{grid-template-columns:44px minmax(0,1fr) auto;gap:10px}.ph{width:44px;height:44px}.pc{font-size:20px}.seg button{padding:0 11px}.side .pc{font-size:30px}.side .ph{width:72px;height:72px}}
+@media (prefers-reduced-motion:no-preference){.track i{transition:width .3s ease}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Présidentielle 2027 : la moyenne des sondages</h1>
+  <p id="sub">Sondages des 30 derniers jours.</p>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Tour">
+      <button type="button" data-t="1" aria-pressed="true">1er tour</button>
+      <button type="button" data-t="2" aria-pressed="false">2nd tour</button>
+    </div>
+    <button type="button" class="fbtn" id="fopen" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>Filtrer<i id="fcount" hidden></i></button>
+  </div>
+</div>
+
+<main class="wrap" id="main"></main>
+
+<footer>
+  <div class="wrap" style="padding:0">
+  <p>Une configuration réunit les sondages qui testent exactement les mêmes candidats. Le chiffre affiché est la moyenne simple de ces sondages, terminés dans les 30 derniers jours (<span id="lim"></span>). Seules les configurations testées par au moins deux sondages sont présentées. Au premier tour, la page montre les six premiers et les ex aequo du sixième rang, dix candidats au plus.</p>
+  <p>« Droite et centre » reprend le regroupement utilisé par les instituts dans leurs hypothèses (Attal, Lisnard, Philippe, Retailleau). Les couleurs sont les couleurs usuelles des partis ; le classement suit uniquement les scores. Un sondage n'est pas une prédiction : il mesure des intentions de vote à un moment donné, avec une marge d'erreur.</p>
+  <p>Sources : notices de la <a href="https://www.commission-des-sondages.fr/">Commission des sondages</a>, compilées par <a href="https://github.com/MieuxVoter/presidentielle2027">Mieux Voter</a> (licence MIT) et par <a href="https://sondax.fr">Sondax</a>, d'après Wikipédia (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>) ; quelques sondages récents saisis à la main depuis les publications des instituts. Les moyennes publiées ici sont partagées sous la même licence CC BY-SA 4.0. Photos : Wikimedia Commons, licences libres.</p>
+  <p>Site indépendant, sans lien avec un parti, un candidat ou un institut. Données mises à jour automatiquement chaque jour<span id="maj"></span>. Conformément à la loi, aucun sondage n'est affiché la veille et le jour de chaque tour de scrutin.</p>
+  </div>
+</footer>
+
+<div id="fl">
+  <div class="scrim" id="scrim"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="fth">
+    <div class="sh"><h3 id="fth">Filtrer</h3><button type="button" class="x" id="fclose" aria-label="Fermer">×</button></div>
+    <div class="sb">
+      <div class="grp"><span class="lab">Tour</span><div class="seg" role="group" aria-label="Tour">
+        <button type="button" data-t="1" aria-pressed="true">1er tour</button><button type="button" data-t="2" aria-pressed="false">2nd tour</button></div></div>
+      <div class="grp"><label class="lab" for="sort">Trier</label>
+        <select id="sort"><option value="n">Les plus testées</option><option value="d">Les plus récentes</option></select></div>
+      <div class="grp"><label class="lab" for="inst">Institut</label><select id="inst"></select></div>
+      <div class="grp" id="gcand"><span class="lab">Candidats <button type="button" class="reset" id="creset" hidden>Effacer</button></span><div class="chips" id="chips"></div><p class="hint">Un clic : présent. Deux clics : absent.</p></div>
+      <div class="grp"><span class="lab" id="count">Configurations</span><div class="cfgs" id="list"></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const DATA=__DATA__;
+const PP="__PREFIX__";
+const PHOTOS=__PHOTOS__;
+const SCRUTIN=__SCRUTIN__;
+const INTERDIT_BUILD=__INTERDIT__;
+const PKEY={"Marine Le Pen":"LP","Jean-Luc Mélenchon":"JLM","David Lisnard":"DL","Raphaël Glucksmann":"RG","Édouard Philippe":"EP","Gabriel Attal":"GA","Bruno Retailleau":"BR","Éric Zemmour":"EZ","François Hollande":"FH","Dominique de Villepin":"DV","Marine Tondelier":"MT","Fabien Roussel":"FR","Nicolas Dupont-Aignan":"NDA","Nathalie Arthaud":"NA","Teddy Riner":"TR","Natacha Polony":"NP","François Ruffin":"FRu","Jordan Bardella":"JB","Olivier Faure":"OF","Christine Lagarde":"CL","Bruno Le Maire":"BLM"};
+const PCOL={"Rassemblement National":"#1d2f6f","La France Insoumise":"#c9184a","Horizons":"#2f8fc9","Place Publique":"#d6336c","Les Républicains":"#2353b8","Reconquête":"#3a3a3a","Renaissance":"#c99a00","Nouvelle Énergie":"#0f8a8a","Parti Socialiste":"#f0717f","Les Écologistes":"#2e9e44","Parti Communiste Français":"#a3001b","Debout la France":"#5a6f8c","La France humaniste":"#7b5ea7","Debout !":"#e5673d","Lutte Ouvrière":"#7a1010","Union Populaire Républicaine":"#2b7a78","Sans étiquette":"#8a8f98"};
+const PARTY={"Nathalie Arthaud":"Lutte Ouvrière","Fabien Roussel":"Parti Communiste Français","Nicolas Dupont-Aignan":"Debout la France","Natacha Polony":"Sans étiquette","Karim Bouamrane":"Parti Socialiste","François Asselineau":"Union Populaire Républicaine"};
+const INST={"IFOP":"Ifop","ELABE":"Elabe","ODOXA":"Odoxa","Harris Interactive":"Toluna Harris Interactive","Harris Interactive (Toluna)":"Toluna Harris Interactive","Ipsos BVA":"Ipsos bva"};
+const RC=["Gabriel Attal","David Lisnard","Édouard Philippe","Bruno Retailleau"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inst=s=>INST[s]||s;
+const M=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+const fd=(s,y)=>{const [a,m,d]=s.split("-");return (+d)+(d==="01"?"er":"")+" "+M[m-1]+(y?" "+a:"")};
+const pct=x=>(Math.round(x*10)/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1});
+const last=n=>{const p=n.split(" ");if(p[1]==="Le")return p.slice(1).join(" ");if(p[1]==="de")return "de "+p.slice(2).join(" ");return p.slice(1).join(" ")};
+const lst=(a,w)=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" "+w+" "+a[a.length-1];
+
+const pad=n=>String(n).padStart(2,"0");
+const now=new Date();const d0=new Date(now.getFullYear(),now.getMonth(),now.getDate()-30);
+const LIM=d0.getFullYear()+"-"+pad(d0.getMonth()+1)+"-"+pad(d0.getDate());
+const P0={};DATA.configurations.forEach(c=>c.moyenne.forEach(m=>P0[m.candidat]=m.parti));
+const party=n=>P0[n]||PARTY[n]||"";
+const col=n=>PCOL[party(n)]||"#8a8f98";
+const all=DATA.configurations.map(c0=>{
+  const ss=c0.sondages.filter(s=>s.terrain.split("/")[1]>=LIM);if(ss.length<2)return null;
+  const c={...c0,sondages:ss,nb:ss.length};
+  c.first=ss.map(s=>s.terrain.split("/")[0]).sort()[0];
+  c.last=ss.map(s=>s.terrain.split("/")[1]).sort().pop();
+  c.insts=[...new Set(ss.map(s=>inst(s.institut)))];
+  const av=c.candidats_testes.map(n=>{const v=ss.map(s=>s.scores[n]).filter(x=>x!=null);return [n,v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*10)/10:0]}).sort((a,b)=>b[1]-a[1]);
+  let top=av;if(c.tour===1){const cut=av[Math.min(5,av.length-1)][1];top=av.filter(x=>x[1]>=cut).slice(0,10)}
+  c.top=top;return c}).filter(Boolean);
+all.forEach((c,i)=>c.k="c"+(i+1));
+
+const T1=all.filter(c=>c.tour===1);
+const freq={};T1.forEach(c=>c.candidats_testes.forEach(n=>freq[n]=(freq[n]||0)+1));
+const FULL=Object.keys(freq);
+const BASE=FULL.filter(n=>freq[n]>2);
+function phrase(c){
+  const has=n=>c.candidats_testes.includes(n);
+  if(c.tour===2)return last(c.candidats_testes[0])+" face à "+last(c.candidats_testes[1]);
+  const R=RC.filter(has);
+  const miss=BASE.filter(n=>!has(n)),added=c.candidats_testes.filter(n=>!BASE.includes(n));
+  const others=miss.filter(n=>!RC.includes(n)).map(last);
+  let s,ex=[];
+  if(R.length&&R.length<=2&&miss.some(n=>RC.includes(n))){
+    s=(R.length===1?"Un seul candidat de la droite et du centre : ":"Deux candidats de la droite et du centre : ")+lst(R.map(last),"et");
+    if(others.length)ex.push("sans "+lst(others,"ni"));
+  }else if(!R.length){s="Aucun candidat de la droite et du centre";if(others.length)ex.push("sans "+lst(others,"ni"))}
+  else s=miss.length?"Tous les candidats sauf "+lst(miss.map(last),"et"):"Les "+BASE.length+" candidats principaux";
+  if(added.length)ex.push("avec "+lst(added.map(last),"et"));
+  return s+(ex.length?", "+ex.join(", "):"");
+}
+all.forEach(c=>c.ph=phrase(c));
+
+let tour=1;const cur={1:null,2:null},cstate={};
+const instSel=$("inst"),sortSel=$("sort");
+function refreshInst(){const L=[...new Set(all.filter(c=>c.tour===tour).flatMap(c=>c.insts))].sort();const v=instSel.value;instSel.innerHTML=`<option value="">Tous les instituts</option>`+L.map(i=>`<option${i===v?" selected":""}>${esc(i)}</option>`).join("")}
+const variable=FULL.filter(n=>freq[n]<T1.length).sort((a,b)=>freq[b]-freq[a]);
+$("chips").innerHTML=variable.map(n=>`<button type="button" class="chip" data-n="${esc(n)}" data-s="0" aria-pressed="false">${esc(last(n))}</button>`).join("");
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=(+b.dataset.s+1)%3;b.dataset.s=s;b.setAttribute("aria-pressed",s?"true":"false");cstate[b.dataset.n]=s;render()});
+$("creset").addEventListener("click",()=>{for(const k in cstate)delete cstate[k];document.querySelectorAll(".chip").forEach(b=>{b.dataset.s=0;b.setAttribute("aria-pressed","false")});render()});
+function visible(){
+  return all.filter(c=>c.tour===tour).filter(c=>{
+    if(instSel.value&&!c.insts.includes(instSel.value))return false;
+    if(tour===1)for(const [n,s] of Object.entries(cstate)){const h=c.candidats_testes.includes(n);if(s===1&&!h||s===2&&h)return false}
+    return true}).sort((a,b)=>sortSel.value==="n"?(b.nb-a.nb)||b.last.localeCompare(a.last):b.last.localeCompare(a.last)||(b.nb-a.nb));
+}
+function renderList(L){
+  $("count").textContent=L.length+(tour===1?" configuration":" duel")+(L.length>1?"s":"");
+  $("list").innerHTML=L.length?L.map(c=>`<button type="button" class="cfg" data-k="${c.k}" aria-current="${cur[tour]===c.k}"><b>${esc(c.ph)}</b><span>${c.nb} sondages · dernier terrain le ${esc(fd(c.last))}</span></button>`).join(""):`<p class="empty">Aucune configuration ne correspond.</p>`;
+  const nf=(instSel.value?1:0)+(tour===1?Object.values(cstate).filter(Boolean).length:0);
+  $("fcount").hidden=!nf;$("fcount").textContent=nf;
+  $("creset").hidden=!Object.values(cstate).some(Boolean);
+}
+$("list").addEventListener("click",e=>{const b=e.target.closest(".cfg");if(!b)return;cur[tour]=b.dataset.k;render();close()});
+instSel.addEventListener("change",render);sortSel.addEventListener("change",render);
+function setTour(t){tour=t;document.querySelectorAll("[data-t]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.t===t)));$("gcand").hidden=t===2;refreshInst();render()}
+document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>setTour(+b.dataset.t)));
+
+const avatar=(n,s)=>{const k=PKEY[n],c=col(n);return k&&PHOTOS[k]?`<img class="ph" style="--pc:${c}" src="${PP+PHOTOS[k]}" alt="" width="${s}" height="${s}">`:`<span class="ph" style="--pc:${c};background:${c}" aria-hidden="true">${esc(n.split(" ").map(w=>w[0]).join("").slice(0,2))}</span>`};
+function polls(c){
+  return `<details><summary>Les ${c.nb} sondages de cette moyenne</summary><ul class="polls">${c.sondages.map(s=>{const [a,b]=s.terrain.split("/");const u=/^https?:\/\/[^ ]+$/.test(s.notice)?s.notice:"https://www.commission-des-sondages.fr/";return `<li>${esc(inst(s.institut))}${s.commanditaire?" pour "+esc(s.commanditaire):""}, du ${esc(fd(a))} au ${esc(fd(b,1))}${s.echantillon?", "+esc(s.echantillon)+" personnes interrogées":""}. <a href="${esc(u)}" rel="noopener">Notice</a></li>`}).join("")}</ul><p>Les notices détaillées de chaque sondage peuvent être consultées auprès de la Commission des sondages.</p></details>`;
+}
+function interdit(){
+  if(INTERDIT_BUILD)return INTERDIT_BUILD;
+  const p=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date()).replace(" ","T");
+  for(const t of SCRUTIN){const d=new Date(t.date+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-2);const v=d.toISOString().slice(0,10)+"T00:00";if(p>=v&&p<t.date+"T20:00")return t.nom}
+  return "";
+}
+function render(){
+  const ban=interdit();
+  if(ban){$("main").innerHTML=`<div class="ban"><h2>Période de réserve électorale</h2><p>La loi interdit de publier des sondages la veille et le jour du scrutin. Les moyennes du ${esc(ban)} reviendront le dimanche à 20 h, après la fermeture des derniers bureaux de vote.</p></div>`;$("fopen").hidden=true;document.querySelectorAll(".bar .seg").forEach(e=>e.hidden=true);return}
+  const L=visible();
+  if(L.length&&!L.some(c=>c.k===cur[tour]))cur[tour]=L[0].k;
+  renderList(L);
+  if(!L.length){$("main").innerHTML=`<p class="empty">Aucune configuration ne correspond à ces filtres.</p>`;return}
+  const i=L.findIndex(c=>c.k===cur[tour]),c=L[i];
+  const head=`<div class="k">${tour===1?"Premier tour":"Second tour"} · ${tour===1?"configuration":"duel"} ${i+1} sur ${L.length}</div><h2>${esc(c.ph)}</h2><p class="meta">Moyenne de ${c.nb} sondages, du ${esc(fd(c.first))} au ${esc(fd(c.last,1))}</p>`;
+  const nav=L.length>1?`<div class="nav"><button type="button" data-go="-1"${i?"":" disabled"}>‹ Précédente</button><button type="button" data-go="1"${i<L.length-1?"":" disabled"}>Suivante ›</button></div>`:"";
+  let body;
+  if(tour===1){
+    const top=c.top,max=Math.max(40,top[0][1]);
+    body=`<div class="rank">${top.map(([n,v])=>{const tie=top.filter(x=>x[1]===v).length>1;return `<div class="row" style="--pc:${col(n)}">${avatar(n,52)}<div class="who"><span class="nm">${esc(n)}${tie?'<span class="eq">ex aequo</span>':""}</span><span class="pt"><span class="dot"></span>${esc(party(n))}</span><div class="track"><i style="width:${v/max*100}%"></i></div></div><span class="pc">${pct(v)} %</span></div>`}).join("")}</div>`;
+    body+=`<details><summary>Voir les ${c.candidats_testes.length} candidats testés et les instituts</summary><p>${esc(c.candidats_testes.join(", "))}.</p><p>Instituts : ${esc(c.insts.join(", "))}.</p></details>${polls(c)}`;
+  }else{
+    const [a,b]=c.top;
+    const side=([n,v])=>`<div class="side" style="--pc:${col(n)}">${avatar(n,88)}<span class="nm">${esc(n)}</span><span class="pt"><span class="dot"></span>${esc(party(n))}</span><span class="pc">${pct(v)} %</span></div>`;
+    body=`<div class="duel">${side(a)}${side(b)}</div><div class="split"><i style="width:${a[1]}%;background:${col(a[0])}"></i><i style="width:${b[1]}%;background:${col(b[0])}"></i></div><details><summary>Instituts</summary><p>${esc(c.insts.join(", "))}.</p></details>${polls(c)}`;
+  }
+  $("main").innerHTML=head+body+nav;
+}
+$("main").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const L=visible();const j=L.findIndex(c=>c.k===cur[tour])+(+b.dataset.go);if(L[j]){cur[tour]=L[j].k;render()}});
+
+let opener=null;
+function open(){opener=document.activeElement;$("fl").className="open";$("fclose").focus()}
+function close(){$("fl").className="";if(opener&&opener.focus)opener.focus()}
+$("fopen").addEventListener("click",open);$("fclose").addEventListener("click",close);$("scrim").addEventListener("click",close);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("fl").className)close()});
+
+const n=new Set(all.flatMap(c=>c.sondages.map(s=>inst(s.institut)+s.terrain))).size;
+$("sub").textContent=`Sondages terminés depuis le ${fd(LIM,1)} : ${n} enquêtes, ${T1.length} configurations de premier tour, ${all.length-T1.length} duels de second tour.`;
+$("lim").textContent="depuis le "+fd(LIM,1);
+if(interdit())$("sub").textContent="Période de réserve électorale : aucun sondage n'est publié la veille et le jour du scrutin.";
+if(DATA.mise_a_jour)$("maj").textContent=" (dernier changement le "+fd(DATA.mise_a_jour,1)+")";
+refreshInst();render();
+}
+</script>
+</body>
+</html>
