@@ -1,6 +1,6 @@
 {
  "mise_a_jour": "2026-12-16",
- "empreinte": "4f6faacf139f28bd",
+ "empreinte": "f8afd5560d62586e",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -293,11 +293,11 @@
    "sondages": [
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Fabien Roussel": 3.0,
       "Jean-Luc Mélenchon": 19.0,
@@ -594,11 +594,11 @@
    "sondages": [
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 21.0,
       "Fabien Roussel": 2.5,
@@ -756,11 +756,11 @@
    "sondages": [
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 2.5,
       "David Lisnard": 14.5,
@@ -806,11 +806,11 @@
     },
     {
      "institut": "Ipsos bva",
-     "commanditaire": "",
+     "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
      "terrain": "2026-11-26/2026-12-03",
      "echantillon": "12490",
-     "notice": "https://www.ipsos.com/fr-fr/presidentielle-2027-intentions-de-vote-enquete-electorale-decembre-2026",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 3.0,
       "David Lisnard": 13.5,
@@ -1798,11 +1798,11 @@
     },
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Jean-Luc Mélenchon": 32.5,
       "Marine Le Pen": 67.5
@@ -1962,11 +1962,11 @@
     },
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 56.0,
       "Raphaël Glucksmann": 44.0
@@ -2090,11 +2090,11 @@
    "sondages": [
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 56.0,
       "Édouard Philippe": 44.0
@@ -2230,11 +2230,11 @@
     },
     {
      "institut": "Elabe",
-     "commanditaire": "",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
      "terrain": "2026-12-10/2026-12-11",
      "echantillon": "1506",
-     "notice": "https://elabe.fr/presidentielle-2027-decembre/",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 50.5,
       "Marine Le Pen": 49.5
