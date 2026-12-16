@@ -1,6 +1,6 @@
 {
- "mise_a_jour": "2026-12-16",
- "empreinte": "cad13beba8c14199",
+ "mise_a_jour": "2026-12-17",
+ "empreinte": "8d8f6a1070616041",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -76,7 +76,7 @@
     {
      "candidat": "Teddy Riner",
      "parti": "Sans étiquette",
-     "score": 2.2
+     "score": 2.1
     },
     {
      "candidat": "Marine Tondelier",
@@ -107,11 +107,11 @@
    "sondages": [
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "Les Echos, Radio Classique",
      "terrain": "2026-12-08/2026-12-09",
-     "echantillon": "945",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1014",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 3.0,
       "David Lisnard": 16.0,
@@ -124,7 +124,7 @@
       "Nathalie Arthaud": 1.0,
       "Nicolas Dupont-Aignan": 1.0,
       "Raphaël Glucksmann": 12.0,
-      "Teddy Riner": 1.0,
+      "Teddy Riner": 0.5,
       "Édouard Philippe": 7.0,
       "Éric Zemmour": 3.0
      }
@@ -589,7 +589,7 @@
     {
      "candidat": "Teddy Riner",
      "parti": "Sans étiquette",
-     "score": 2.0
+     "score": 1.8
     },
     {
      "candidat": "Fabien Roussel",
@@ -615,11 +615,11 @@
    "sondages": [
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "Les Echos, Radio Classique",
      "terrain": "2026-12-08/2026-12-09",
-     "echantillon": "945",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1014",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 3.0,
       "David Lisnard": 16.0,
@@ -631,7 +631,7 @@
       "Nathalie Arthaud": 1.0,
       "Nicolas Dupont-Aignan": 1.0,
       "Raphaël Glucksmann": 12.0,
-      "Teddy Riner": 1.0,
+      "Teddy Riner": 0.5,
       "Édouard Philippe": 9.0,
       "Éric Zemmour": 3.0
      }
