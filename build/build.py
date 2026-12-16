@@ -45,7 +45,15 @@ INST = {"ifop": "Ifop", "ifop fiducial": "Ifop", "elabe": "Elabe", "odoxa": "Odo
         "harris interactive": "Toluna Harris Interactive", "harris interactive toluna": "Toluna Harris Interactive",
         "toluna harris interactive": "Toluna Harris Interactive", "verian": "Verian", "kantar": "Verian",
         "csa": "CSA", "viavoice": "Viavoice"}
-def institut(s): return INST.get(key(s), (s or "").strip())
+CORE = [("harris", "Toluna Harris Interactive"), ("ipsos", "Ipsos bva"), ("ifop", "Ifop"), ("elabe", "Elabe"),
+        ("odoxa", "Odoxa"), ("opinionway", "OpinionWay"), ("yougov", "YouGov"), ("cluster", "Cluster17"),
+        ("verian", "Verian"), ("kantar", "Verian")]
+def institut(s):
+    k = key(s)
+    if k in INST: return INST[k]
+    for mot, nom in CORE:
+        if mot in k.replace(" ", ""): return nom
+    return (s or "").strip()
 
 CANDS = json.load(open(P("data", "candidats.json"), encoding="utf-8"))
 CKEY = {key(n): n for n in CANDS}
