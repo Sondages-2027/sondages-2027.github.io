@@ -1,6 +1,6 @@
 {
- "mise_a_jour": "2026-12-17",
- "empreinte": "d3b28048480230c6",
+ "mise_a_jour": "2026-12-18",
+ "empreinte": "bda373913ea97697",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -2087,8 +2087,8 @@
     "Marine Le Pen",
     "Jean-Luc Mélenchon"
    ],
-   "nb_sondages": 13,
-   "premier_terrain": "2026-11-10",
+   "nb_sondages": 12,
+   "premier_terrain": "2026-11-12",
    "dernier_terrain": "2026-12-16",
    "instituts": [
     "Elabe",
@@ -2102,12 +2102,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 66.9
+     "score": 66.8
     },
     {
      "candidat": "Jean-Luc Mélenchon",
      "parti": "La France Insoumise",
-     "score": 33.1
+     "score": 33.2
     }
    ],
    "sondages": [
@@ -2254,18 +2254,6 @@
       "Jean-Luc Mélenchon": 31.5,
       "Marine Le Pen": 68.5
      }
-    },
-    {
-     "institut": "OpinionWay",
-     "commanditaire": "CNews",
-     "terrain": "2026-11-10/2026-11-12",
-     "echantillon": "1001",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10371-pres-iv-opinionway-cnews-12-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Jean-Luc Mélenchon": 32.0,
-      "Marine Le Pen": 68.0
-     }
     }
    ],
    "id": "T2-001"
@@ -2276,8 +2264,8 @@
     "Marine Le Pen",
     "Raphaël Glucksmann"
    ],
-   "nb_sondages": 11,
-   "premier_terrain": "2026-11-10",
+   "nb_sondages": 10,
+   "premier_terrain": "2026-11-12",
    "dernier_terrain": "2026-12-16",
    "instituts": [
     "Elabe",
@@ -2290,12 +2278,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 56.4
+     "score": 56.2
     },
     {
      "candidat": "Raphaël Glucksmann",
      "parti": "Place Publique",
-     "score": 43.6
+     "score": 43.8
     }
    ],
    "sondages": [
@@ -2418,18 +2406,6 @@
       "Marine Le Pen": 55.0,
       "Raphaël Glucksmann": 45.0
      }
-    },
-    {
-     "institut": "OpinionWay",
-     "commanditaire": "CNews",
-     "terrain": "2026-11-10/2026-11-12",
-     "echantillon": "1001",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10371-pres-iv-opinionway-cnews-12-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 58.0,
-      "Raphaël Glucksmann": 42.0
-     }
     }
    ],
    "id": "T2-002"
@@ -2440,8 +2416,8 @@
     "Marine Le Pen",
     "Édouard Philippe"
    ],
-   "nb_sondages": 10,
-   "premier_terrain": "2026-11-10",
+   "nb_sondages": 9,
+   "premier_terrain": "2026-11-12",
    "dernier_terrain": "2026-12-16",
    "instituts": [
     "Elabe",
@@ -2454,12 +2430,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 56.2
+     "score": 56.3
     },
     {
      "candidat": "Édouard Philippe",
      "parti": "Horizons",
-     "score": 43.8
+     "score": 43.7
     }
    ],
    "sondages": [
@@ -2569,18 +2545,6 @@
      "scores": {
       "Marine Le Pen": 55.0,
       "Édouard Philippe": 45.0
-     }
-    },
-    {
-     "institut": "OpinionWay",
-     "commanditaire": "CNews",
-     "terrain": "2026-11-10/2026-11-12",
-     "echantillon": "1001",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10371-pres-iv-opinionway-cnews-12-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 56.0,
-      "Édouard Philippe": 44.0
      }
     }
    ],
