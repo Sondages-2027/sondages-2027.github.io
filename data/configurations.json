@@ -1,6 +1,6 @@
 {
  "mise_a_jour": "2026-12-17",
- "empreinte": "8d8f6a1070616041",
+ "empreinte": "d3b28048480230c6",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -388,6 +388,215 @@
    "tour": 1,
    "candidats_testes": [
     "Marine Le Pen",
+    "Jean-Luc Mélenchon",
+    "David Lisnard",
+    "Raphaël Glucksmann",
+    "Édouard Philippe",
+    "Éric Zemmour",
+    "Gabriel Attal",
+    "Bruno Retailleau",
+    "Nicolas Dupont-Aignan",
+    "Dominique de Villepin",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "Teddy Riner",
+    "Natacha Polony",
+    "Nathalie Arthaud"
+   ],
+   "nb_sondages": 4,
+   "premier_terrain": "2026-11-26",
+   "dernier_terrain": "2026-12-15",
+   "instituts": [
+    "Elabe",
+    "Ifop",
+    "Ipsos bva",
+    "YouGov"
+   ],
+   "moyenne": [
+    {
+     "candidat": "Marine Le Pen",
+     "parti": "Rassemblement National",
+     "score": 30.6
+    },
+    {
+     "candidat": "Jean-Luc Mélenchon",
+     "parti": "La France Insoumise",
+     "score": 16.4
+    },
+    {
+     "candidat": "David Lisnard",
+     "parti": "Nouvelle Énergie",
+     "score": 14.8
+    },
+    {
+     "candidat": "Raphaël Glucksmann",
+     "parti": "Place Publique",
+     "score": 11.1
+    },
+    {
+     "candidat": "Édouard Philippe",
+     "parti": "Horizons",
+     "score": 6.8
+    },
+    {
+     "candidat": "Éric Zemmour",
+     "parti": "Reconquête",
+     "score": 3.2
+    },
+    {
+     "candidat": "Gabriel Attal",
+     "parti": "Renaissance",
+     "score": 3.0
+    },
+    {
+     "candidat": "Bruno Retailleau",
+     "parti": "Les Républicains",
+     "score": 2.9
+    },
+    {
+     "candidat": "Nicolas Dupont-Aignan",
+     "parti": "Debout la France",
+     "score": 2.1
+    },
+    {
+     "candidat": "Dominique de Villepin",
+     "parti": "La France humaniste",
+     "score": 2.0
+    },
+    {
+     "candidat": "Fabien Roussel",
+     "parti": "Parti Communiste Français",
+     "score": 1.9
+    },
+    {
+     "candidat": "Marine Tondelier",
+     "parti": "Les Écologistes",
+     "score": 1.9
+    },
+    {
+     "candidat": "Teddy Riner",
+     "parti": "Sans étiquette",
+     "score": 1.4
+    },
+    {
+     "candidat": "Natacha Polony",
+     "parti": "Sans étiquette",
+     "score": 1.1
+    },
+    {
+     "candidat": "Nathalie Arthaud",
+     "parti": "Lutte Ouvrière",
+     "score": 0.6
+    }
+   ],
+   "sondages": [
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Bruno Retailleau": 4.0,
+      "David Lisnard": 14.0,
+      "Dominique de Villepin": 2.0,
+      "Fabien Roussel": 2.0,
+      "Gabriel Attal": 3.0,
+      "Jean-Luc Mélenchon": 13.0,
+      "Marine Le Pen": 32.0,
+      "Marine Tondelier": 2.0,
+      "Natacha Polony": 1.0,
+      "Nathalie Arthaud": 1.0,
+      "Nicolas Dupont-Aignan": 2.0,
+      "Raphaël Glucksmann": 12.0,
+      "Teddy Riner": 1.0,
+      "Édouard Philippe": 6.0,
+      "Éric Zemmour": 4.0
+     }
+    },
+    {
+     "institut": "Elabe",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
+     "terrain": "2026-12-10/2026-12-11",
+     "echantillon": "1506",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Bruno Retailleau": 2.5,
+      "David Lisnard": 14.5,
+      "Dominique de Villepin": 2.0,
+      "Fabien Roussel": 1.5,
+      "Gabriel Attal": 3.0,
+      "Jean-Luc Mélenchon": 17.0,
+      "Marine Le Pen": 30.0,
+      "Marine Tondelier": 1.5,
+      "Natacha Polony": 1.5,
+      "Nathalie Arthaud": 1.0,
+      "Nicolas Dupont-Aignan": 3.0,
+      "Raphaël Glucksmann": 11.5,
+      "Teddy Riner": 1.5,
+      "Édouard Philippe": 6.5,
+      "Éric Zemmour": 3.0
+     }
+    },
+    {
+     "institut": "Ifop",
+     "commanditaire": "LCI, Sud Radio",
+     "terrain": "2026-12-07/2026-12-09",
+     "echantillon": "2020",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10423-pres-iv-ifop-lci-10-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Bruno Retailleau": 2.0,
+      "David Lisnard": 17.0,
+      "Dominique de Villepin": 1.5,
+      "Fabien Roussel": 2.0,
+      "Gabriel Attal": 3.0,
+      "Jean-Luc Mélenchon": 18.0,
+      "Marine Le Pen": 31.0,
+      "Marine Tondelier": 1.5,
+      "Natacha Polony": 1.0,
+      "Nathalie Arthaud": 0.0,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Raphaël Glucksmann": 10.0,
+      "Teddy Riner": 1.5,
+      "Édouard Philippe": 7.0,
+      "Éric Zemmour": 3.0
+     }
+    },
+    {
+     "institut": "Ipsos bva",
+     "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+     "terrain": "2026-11-26/2026-12-03",
+     "echantillon": "12490",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Bruno Retailleau": 3.0,
+      "David Lisnard": 13.5,
+      "Dominique de Villepin": 2.5,
+      "Fabien Roussel": 2.0,
+      "Gabriel Attal": 3.0,
+      "Jean-Luc Mélenchon": 17.5,
+      "Marine Le Pen": 29.5,
+      "Marine Tondelier": 2.5,
+      "Natacha Polony": 1.0,
+      "Nathalie Arthaud": 0.5,
+      "Nicolas Dupont-Aignan": 2.0,
+      "Raphaël Glucksmann": 11.0,
+      "Teddy Riner": 1.5,
+      "Édouard Philippe": 7.5,
+      "Éric Zemmour": 3.0
+     }
+    }
+   ],
+   "id": "T1-003"
+  },
+  {
+   "tour": 1,
+   "candidats_testes": [
+    "Marine Le Pen",
     "David Lisnard",
     "Jean-Luc Mélenchon",
     "Raphaël Glucksmann",
@@ -519,7 +728,7 @@
      }
     }
    ],
-   "id": "T1-003"
+   "id": "T1-004"
   },
   {
    "tour": 1,
@@ -683,7 +892,7 @@
      }
     }
    ],
-   "id": "T1-004"
+   "id": "T1-005"
   },
   {
    "tour": 1,
@@ -693,180 +902,162 @@
     "David Lisnard",
     "Raphaël Glucksmann",
     "Édouard Philippe",
+    "Bruno Retailleau",
     "Gabriel Attal",
     "Éric Zemmour",
-    "Bruno Retailleau",
-    "Nicolas Dupont-Aignan",
     "Dominique de Villepin",
     "Fabien Roussel",
+    "Nicolas Dupont-Aignan",
     "Marine Tondelier",
-    "Teddy Riner",
-    "Natacha Polony",
     "Nathalie Arthaud"
    ],
    "nb_sondages": 3,
-   "premier_terrain": "2026-11-26",
-   "dernier_terrain": "2026-12-11",
+   "premier_terrain": "2026-11-24",
+   "dernier_terrain": "2026-12-15",
    "instituts": [
-    "Elabe",
+    "Cluster17",
     "Ifop",
-    "Ipsos bva"
+    "YouGov"
    ],
    "moyenne": [
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 30.2
+     "score": 31.7
     },
     {
      "candidat": "Jean-Luc Mélenchon",
      "parti": "La France Insoumise",
-     "score": 17.5
+     "score": 17.8
     },
     {
      "candidat": "David Lisnard",
      "parti": "Nouvelle Énergie",
-     "score": 15.0
+     "score": 13.7
     },
     {
      "candidat": "Raphaël Glucksmann",
      "parti": "Place Publique",
-     "score": 10.8
+     "score": 10.0
     },
     {
      "candidat": "Édouard Philippe",
      "parti": "Horizons",
-     "score": 7.0
-    },
-    {
-     "candidat": "Gabriel Attal",
-     "parti": "Renaissance",
-     "score": 3.0
-    },
-    {
-     "candidat": "Éric Zemmour",
-     "parti": "Reconquête",
-     "score": 3.0
+     "score": 7.2
     },
     {
      "candidat": "Bruno Retailleau",
      "parti": "Les Républicains",
-     "score": 2.5
+     "score": 4.2
     },
     {
-     "candidat": "Nicolas Dupont-Aignan",
-     "parti": "Debout la France",
-     "score": 2.2
+     "candidat": "Gabriel Attal",
+     "parti": "Renaissance",
+     "score": 3.3
+    },
+    {
+     "candidat": "Éric Zemmour",
+     "parti": "Reconquête",
+     "score": 2.5
     },
     {
      "candidat": "Dominique de Villepin",
      "parti": "La France humaniste",
-     "score": 2.0
+     "score": 2.3
     },
     {
      "candidat": "Fabien Roussel",
      "parti": "Parti Communiste Français",
-     "score": 1.8
+     "score": 2.3
+    },
+    {
+     "candidat": "Nicolas Dupont-Aignan",
+     "parti": "Debout la France",
+     "score": 2.3
     },
     {
      "candidat": "Marine Tondelier",
      "parti": "Les Écologistes",
-     "score": 1.8
-    },
-    {
-     "candidat": "Teddy Riner",
-     "parti": "Sans étiquette",
-     "score": 1.5
-    },
-    {
-     "candidat": "Natacha Polony",
-     "parti": "Sans étiquette",
-     "score": 1.2
+     "score": 2.0
     },
     {
      "candidat": "Nathalie Arthaud",
      "parti": "Lutte Ouvrière",
-     "score": 0.5
+     "score": 1.0
     }
    ],
    "sondages": [
     {
-     "institut": "Elabe",
-     "commanditaire": "BFMTV, La Tribune Dimanche",
-     "terrain": "2026-12-10/2026-12-11",
-     "echantillon": "1506",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
-     "source": "Mieux Voter",
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
      "scores": {
-      "Bruno Retailleau": 2.5,
-      "David Lisnard": 14.5,
+      "Bruno Retailleau": 4.0,
+      "David Lisnard": 15.0,
       "Dominique de Villepin": 2.0,
-      "Fabien Roussel": 1.5,
-      "Gabriel Attal": 3.0,
-      "Jean-Luc Mélenchon": 17.0,
-      "Marine Le Pen": 30.0,
-      "Marine Tondelier": 1.5,
-      "Natacha Polony": 1.5,
-      "Nathalie Arthaud": 1.0,
+      "Fabien Roussel": 3.0,
+      "Gabriel Attal": 4.0,
+      "Jean-Luc Mélenchon": 15.0,
+      "Marine Le Pen": 31.0,
+      "Marine Tondelier": 2.0,
+      "Nathalie Arthaud": 2.0,
       "Nicolas Dupont-Aignan": 3.0,
-      "Raphaël Glucksmann": 11.5,
-      "Teddy Riner": 1.5,
-      "Édouard Philippe": 6.5,
+      "Raphaël Glucksmann": 12.0,
+      "Édouard Philippe": 5.0,
       "Éric Zemmour": 3.0
      }
     },
     {
      "institut": "Ifop",
-     "commanditaire": "LCI, Sud Radio",
-     "terrain": "2026-12-07/2026-12-09",
-     "echantillon": "2020",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10423-pres-iv-ifop-lci-10-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Bruno Retailleau": 2.0,
-      "David Lisnard": 17.0,
-      "Dominique de Villepin": 1.5,
-      "Fabien Roussel": 2.0,
-      "Gabriel Attal": 3.0,
-      "Jean-Luc Mélenchon": 18.0,
-      "Marine Le Pen": 31.0,
-      "Marine Tondelier": 1.5,
-      "Natacha Polony": 1.0,
-      "Nathalie Arthaud": 0.0,
-      "Nicolas Dupont-Aignan": 1.5,
-      "Raphaël Glucksmann": 10.0,
-      "Teddy Riner": 1.5,
-      "Édouard Philippe": 7.0,
-      "Éric Zemmour": 3.0
-     }
-    },
-    {
-     "institut": "Ipsos bva",
-     "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
-     "terrain": "2026-11-26/2026-12-03",
-     "echantillon": "12490",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf)",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
+     "terrain": "2026-11-27/2026-11-30",
+     "echantillon": "1820",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10405-pres-iv-ifop-1er-decembre.pdf)",
      "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 3.0,
-      "David Lisnard": 13.5,
-      "Dominique de Villepin": 2.5,
+      "David Lisnard": 15.0,
+      "Dominique de Villepin": 2.0,
       "Fabien Roussel": 2.0,
-      "Gabriel Attal": 3.0,
+      "Gabriel Attal": 3.5,
       "Jean-Luc Mélenchon": 17.5,
-      "Marine Le Pen": 29.5,
-      "Marine Tondelier": 2.5,
-      "Natacha Polony": 1.0,
+      "Marine Le Pen": 35.0,
+      "Marine Tondelier": 2.0,
       "Nathalie Arthaud": 0.5,
-      "Nicolas Dupont-Aignan": 2.0,
-      "Raphaël Glucksmann": 11.0,
-      "Teddy Riner": 1.5,
-      "Édouard Philippe": 7.5,
-      "Éric Zemmour": 3.0
+      "Nicolas Dupont-Aignan": 1.5,
+      "Raphaël Glucksmann": 8.0,
+      "Édouard Philippe": 8.0,
+      "Éric Zemmour": 2.0
+     }
+    },
+    {
+     "institut": "Cluster17",
+     "commanditaire": "Politico",
+     "terrain": "2026-11-24/2026-11-26",
+     "echantillon": "1640",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10404-pres-iv-cluster17-politico-30-novembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Bruno Retailleau": 5.5,
+      "David Lisnard": 11.0,
+      "Dominique de Villepin": 3.0,
+      "Fabien Roussel": 2.0,
+      "Gabriel Attal": 2.5,
+      "Jean-Luc Mélenchon": 21.0,
+      "Marine Le Pen": 29.0,
+      "Marine Tondelier": 2.0,
+      "Nathalie Arthaud": 0.5,
+      "Nicolas Dupont-Aignan": 2.5,
+      "Raphaël Glucksmann": 10.0,
+      "Édouard Philippe": 8.5,
+      "Éric Zemmour": 2.5
      }
     }
    ],
-   "id": "T1-005"
+   "id": "T1-006"
   },
   {
    "tour": 1,
@@ -999,7 +1190,7 @@
      }
     }
    ],
-   "id": "T1-006"
+   "id": "T1-007"
   },
   {
    "tour": 1,
@@ -1124,7 +1315,7 @@
      }
     }
    ],
-   "id": "T1-007"
+   "id": "T1-008"
   },
   {
    "tour": 1,
@@ -1249,7 +1440,7 @@
      }
     }
    ],
-   "id": "T1-008"
+   "id": "T1-009"
   },
   {
    "tour": 1,
@@ -1363,147 +1554,6 @@
       "Raphaël Glucksmann": 11.0,
       "Édouard Philippe": 14.0,
       "Éric Zemmour": 3.0
-     }
-    }
-   ],
-   "id": "T1-009"
-  },
-  {
-   "tour": 1,
-   "candidats_testes": [
-    "Marine Le Pen",
-    "Jean-Luc Mélenchon",
-    "David Lisnard",
-    "Raphaël Glucksmann",
-    "Édouard Philippe",
-    "Bruno Retailleau",
-    "Gabriel Attal",
-    "Dominique de Villepin",
-    "Éric Zemmour",
-    "Fabien Roussel",
-    "Marine Tondelier",
-    "Nicolas Dupont-Aignan",
-    "Nathalie Arthaud"
-   ],
-   "nb_sondages": 2,
-   "premier_terrain": "2026-11-24",
-   "dernier_terrain": "2026-11-30",
-   "instituts": [
-    "Cluster17",
-    "Ifop"
-   ],
-   "moyenne": [
-    {
-     "candidat": "Marine Le Pen",
-     "parti": "Rassemblement National",
-     "score": 32.0
-    },
-    {
-     "candidat": "Jean-Luc Mélenchon",
-     "parti": "La France Insoumise",
-     "score": 19.2
-    },
-    {
-     "candidat": "David Lisnard",
-     "parti": "Nouvelle Énergie",
-     "score": 13.0
-    },
-    {
-     "candidat": "Raphaël Glucksmann",
-     "parti": "Place Publique",
-     "score": 9.0
-    },
-    {
-     "candidat": "Édouard Philippe",
-     "parti": "Horizons",
-     "score": 8.2
-    },
-    {
-     "candidat": "Bruno Retailleau",
-     "parti": "Les Républicains",
-     "score": 4.2
-    },
-    {
-     "candidat": "Gabriel Attal",
-     "parti": "Renaissance",
-     "score": 3.0
-    },
-    {
-     "candidat": "Dominique de Villepin",
-     "parti": "La France humaniste",
-     "score": 2.5
-    },
-    {
-     "candidat": "Éric Zemmour",
-     "parti": "Reconquête",
-     "score": 2.2
-    },
-    {
-     "candidat": "Fabien Roussel",
-     "parti": "Parti Communiste Français",
-     "score": 2.0
-    },
-    {
-     "candidat": "Marine Tondelier",
-     "parti": "Les Écologistes",
-     "score": 2.0
-    },
-    {
-     "candidat": "Nicolas Dupont-Aignan",
-     "parti": "Debout la France",
-     "score": 2.0
-    },
-    {
-     "candidat": "Nathalie Arthaud",
-     "parti": "Lutte Ouvrière",
-     "score": 0.5
-    }
-   ],
-   "sondages": [
-    {
-     "institut": "Ifop",
-     "commanditaire": "LCI, Le Figaro, Sud Radio",
-     "terrain": "2026-11-27/2026-11-30",
-     "echantillon": "1820",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10405-pres-iv-ifop-1er-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Bruno Retailleau": 3.0,
-      "David Lisnard": 15.0,
-      "Dominique de Villepin": 2.0,
-      "Fabien Roussel": 2.0,
-      "Gabriel Attal": 3.5,
-      "Jean-Luc Mélenchon": 17.5,
-      "Marine Le Pen": 35.0,
-      "Marine Tondelier": 2.0,
-      "Nathalie Arthaud": 0.5,
-      "Nicolas Dupont-Aignan": 1.5,
-      "Raphaël Glucksmann": 8.0,
-      "Édouard Philippe": 8.0,
-      "Éric Zemmour": 2.0
-     }
-    },
-    {
-     "institut": "Cluster17",
-     "commanditaire": "Politico",
-     "terrain": "2026-11-24/2026-11-26",
-     "echantillon": "1640",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10404-pres-iv-cluster17-politico-30-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Bruno Retailleau": 5.5,
-      "David Lisnard": 11.0,
-      "Dominique de Villepin": 3.0,
-      "Fabien Roussel": 2.0,
-      "Gabriel Attal": 2.5,
-      "Jean-Luc Mélenchon": 21.0,
-      "Marine Le Pen": 29.0,
-      "Marine Tondelier": 2.0,
-      "Nathalie Arthaud": 0.5,
-      "Nicolas Dupont-Aignan": 2.5,
-      "Raphaël Glucksmann": 10.0,
-      "Édouard Philippe": 8.5,
-      "Éric Zemmour": 2.5
      }
     }
    ],
@@ -1653,6 +1703,131 @@
    "tour": 1,
    "candidats_testes": [
     "Marine Le Pen",
+    "David Lisnard",
+    "Jean-Luc Mélenchon",
+    "Raphaël Glucksmann",
+    "Édouard Philippe",
+    "Dominique de Villepin",
+    "Éric Zemmour",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "Nicolas Dupont-Aignan",
+    "Nathalie Arthaud"
+   ],
+   "nb_sondages": 2,
+   "premier_terrain": "2026-11-27",
+   "dernier_terrain": "2026-12-15",
+   "instituts": [
+    "Ifop",
+    "YouGov"
+   ],
+   "moyenne": [
+    {
+     "candidat": "Marine Le Pen",
+     "parti": "Rassemblement National",
+     "score": 34.5
+    },
+    {
+     "candidat": "David Lisnard",
+     "parti": "Nouvelle Énergie",
+     "score": 16.8
+    },
+    {
+     "candidat": "Jean-Luc Mélenchon",
+     "parti": "La France Insoumise",
+     "score": 15.8
+    },
+    {
+     "candidat": "Raphaël Glucksmann",
+     "parti": "Place Publique",
+     "score": 10.8
+    },
+    {
+     "candidat": "Édouard Philippe",
+     "parti": "Horizons",
+     "score": 8.5
+    },
+    {
+     "candidat": "Dominique de Villepin",
+     "parti": "La France humaniste",
+     "score": 3.0
+    },
+    {
+     "candidat": "Éric Zemmour",
+     "parti": "Reconquête",
+     "score": 3.0
+    },
+    {
+     "candidat": "Fabien Roussel",
+     "parti": "Parti Communiste Français",
+     "score": 2.5
+    },
+    {
+     "candidat": "Marine Tondelier",
+     "parti": "Les Écologistes",
+     "score": 2.2
+    },
+    {
+     "candidat": "Nicolas Dupont-Aignan",
+     "parti": "Debout la France",
+     "score": 1.8
+    },
+    {
+     "candidat": "Nathalie Arthaud",
+     "parti": "Lutte Ouvrière",
+     "score": 1.2
+    }
+   ],
+   "sondages": [
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "David Lisnard": 17.0,
+      "Dominique de Villepin": 4.0,
+      "Fabien Roussel": 3.0,
+      "Jean-Luc Mélenchon": 14.0,
+      "Marine Le Pen": 33.0,
+      "Marine Tondelier": 2.0,
+      "Nathalie Arthaud": 2.0,
+      "Nicolas Dupont-Aignan": 2.0,
+      "Raphaël Glucksmann": 12.0,
+      "Édouard Philippe": 7.0,
+      "Éric Zemmour": 4.0
+     }
+    },
+    {
+     "institut": "Ifop",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
+     "terrain": "2026-11-27/2026-11-30",
+     "echantillon": "1820",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10405-pres-iv-ifop-1er-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "David Lisnard": 16.5,
+      "Dominique de Villepin": 2.0,
+      "Fabien Roussel": 2.0,
+      "Jean-Luc Mélenchon": 17.5,
+      "Marine Le Pen": 36.0,
+      "Marine Tondelier": 2.5,
+      "Nathalie Arthaud": 0.5,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Raphaël Glucksmann": 9.5,
+      "Édouard Philippe": 10.0,
+      "Éric Zemmour": 2.0
+     }
+    }
+   ],
+   "id": "T1-012"
+  },
+  {
+   "tour": 1,
+   "candidats_testes": [
+    "Marine Le Pen",
     "Jean-Luc Mélenchon",
     "David Lisnard",
     "Raphaël Glucksmann",
@@ -1788,7 +1963,7 @@
      }
     }
    ],
-   "id": "T1-012"
+   "id": "T1-013"
   },
   {
    "tour": 1,
@@ -1904,7 +2079,7 @@
      }
     }
    ],
-   "id": "T1-013"
+   "id": "T1-014"
   },
   {
    "tour": 2,
@@ -1912,7 +2087,7 @@
     "Marine Le Pen",
     "Jean-Luc Mélenchon"
    ],
-   "nb_sondages": 12,
+   "nb_sondages": 13,
    "premier_terrain": "2026-11-10",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -1946,6 +2121,18 @@
      "scores": {
       "Jean-Luc Mélenchon": 34.0,
       "Marine Le Pen": 66.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Jean-Luc Mélenchon": 33.0,
+      "Marine Le Pen": 67.0
      }
     },
     {
@@ -2089,7 +2276,7 @@
     "Marine Le Pen",
     "Raphaël Glucksmann"
    ],
-   "nb_sondages": 10,
+   "nb_sondages": 11,
    "premier_terrain": "2026-11-10",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -2122,6 +2309,18 @@
      "scores": {
       "Marine Le Pen": 55.0,
       "Raphaël Glucksmann": 45.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Marine Le Pen": 56.0,
+      "Raphaël Glucksmann": 44.0
      }
     },
     {
@@ -2241,7 +2440,7 @@
     "Marine Le Pen",
     "Édouard Philippe"
    ],
-   "nb_sondages": 9,
+   "nb_sondages": 10,
    "premier_terrain": "2026-11-10",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -2255,12 +2454,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 56.1
+     "score": 56.2
     },
     {
      "candidat": "Édouard Philippe",
      "parti": "Horizons",
-     "score": 43.9
+     "score": 43.8
     }
    ],
    "sondages": [
@@ -2274,6 +2473,18 @@
      "scores": {
       "Marine Le Pen": 57.0,
       "Édouard Philippe": 43.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Marine Le Pen": 58.0,
+      "Édouard Philippe": 42.0
      }
     },
     {
@@ -2381,7 +2592,7 @@
     "Marine Le Pen",
     "David Lisnard"
    ],
-   "nb_sondages": 8,
+   "nb_sondages": 9,
    "premier_terrain": "2026-11-25",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -2389,18 +2600,19 @@
     "Ifop",
     "Odoxa",
     "OpinionWay",
-    "Toluna Harris Interactive"
+    "Toluna Harris Interactive",
+    "YouGov"
    ],
    "moyenne": [
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 50.6
+     "score": 50.8
     },
     {
      "candidat": "David Lisnard",
      "parti": "Nouvelle Énergie",
-     "score": 49.4
+     "score": 49.2
     }
    ],
    "sondages": [
@@ -2414,6 +2626,18 @@
      "scores": {
       "David Lisnard": 49.0,
       "Marine Le Pen": 51.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "David Lisnard": 47.0,
+      "Marine Le Pen": 53.0
      }
     },
     {
@@ -2509,9 +2733,9 @@
     "Marine Le Pen",
     "Gabriel Attal"
    ],
-   "nb_sondages": 2,
+   "nb_sondages": 3,
    "premier_terrain": "2026-11-12",
-   "dernier_terrain": "2026-11-30",
+   "dernier_terrain": "2026-12-15",
    "instituts": [
     "Ifop",
     "YouGov"
@@ -2520,15 +2744,27 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 57.5
+     "score": 58.3
     },
     {
      "candidat": "Gabriel Attal",
      "parti": "Renaissance",
-     "score": 42.5
+     "score": 41.7
     }
    ],
    "sondages": [
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Gabriel Attal": 40.0,
+      "Marine Le Pen": 60.0
+     }
+    },
     {
      "institut": "Ifop",
      "commanditaire": "LCI, Le Figaro, Sud Radio",
@@ -2555,6 +2791,58 @@
     }
    ],
    "id": "T2-005"
+  },
+  {
+   "tour": 2,
+   "candidats_testes": [
+    "Édouard Philippe",
+    "Jean-Luc Mélenchon"
+   ],
+   "nb_sondages": 2,
+   "premier_terrain": "2026-11-12",
+   "dernier_terrain": "2026-12-15",
+   "instituts": [
+    "YouGov"
+   ],
+   "moyenne": [
+    {
+     "candidat": "Édouard Philippe",
+     "parti": "Horizons",
+     "score": 61.5
+    },
+    {
+     "candidat": "Jean-Luc Mélenchon",
+     "parti": "La France Insoumise",
+     "score": 38.5
+    }
+   ],
+   "sondages": [
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Jean-Luc Mélenchon": 38.0,
+      "Édouard Philippe": 62.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "Le HuffPost",
+     "terrain": "2026-11-12/2026-11-17",
+     "echantillon": "1030",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10382-pres-iv-yougov-le-huffpost-19-novembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Jean-Luc Mélenchon": 39.0,
+      "Édouard Philippe": 61.0
+     }
+    }
+   ],
+   "id": "T2-006"
   }
  ]
 }
