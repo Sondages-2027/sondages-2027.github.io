@@ -1,6 +1,6 @@
 {
  "mise_a_jour": "2026-12-18",
- "empreinte": "bda373913ea97697",
+ "empreinte": "066c40d372ef6a22",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -293,11 +293,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Fabien Roussel": 3.0,
       "Jean-Luc Mélenchon": 21.5,
@@ -657,11 +657,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 23.0,
       "Fabien Roussel": 3.0,
@@ -2040,11 +2040,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 18.5,
       "Dominique de Villepin": 2.0,
@@ -2113,11 +2113,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Jean-Luc Mélenchon": 34.0,
       "Marine Le Pen": 66.0
@@ -2289,11 +2289,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 55.0,
       "Raphaël Glucksmann": 45.0
@@ -2441,11 +2441,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 57.0,
       "Édouard Philippe": 43.0
@@ -2582,11 +2582,11 @@
    "sondages": [
     {
      "institut": "Ifop",
-     "commanditaire": "",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
      "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1605",
-     "notice": "",
-     "source": "Sondax",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 49.0,
       "Marine Le Pen": 51.0
