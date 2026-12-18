@@ -1,6 +1,6 @@
 {
- "mise_a_jour": "2026-12-18",
- "empreinte": "066c40d372ef6a22",
+ "mise_a_jour": "2026-12-19",
+ "empreinte": "d833f054476c5bb2",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -2087,7 +2087,7 @@
     "Marine Le Pen",
     "Jean-Luc Mélenchon"
    ],
-   "nb_sondages": 12,
+   "nb_sondages": 11,
    "premier_terrain": "2026-11-12",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -2102,12 +2102,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 66.8
+     "score": 66.7
     },
     {
      "candidat": "Jean-Luc Mélenchon",
      "parti": "La France Insoumise",
-     "score": 33.2
+     "score": 33.3
     }
    ],
    "sondages": [
@@ -2242,18 +2242,6 @@
       "Jean-Luc Mélenchon": 37.0,
       "Marine Le Pen": 63.0
      }
-    },
-    {
-     "institut": "Elabe",
-     "commanditaire": "BFMTV, La Tribune Dimanche",
-     "terrain": "2026-11-12/2026-11-13",
-     "echantillon": "1500",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10375-pres-iv-elabe-14-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Jean-Luc Mélenchon": 31.5,
-      "Marine Le Pen": 68.5
-     }
     }
    ],
    "id": "T2-001"
@@ -2264,7 +2252,7 @@
     "Marine Le Pen",
     "Raphaël Glucksmann"
    ],
-   "nb_sondages": 10,
+   "nb_sondages": 9,
    "premier_terrain": "2026-11-12",
    "dernier_terrain": "2026-12-16",
    "instituts": [
@@ -2278,12 +2266,12 @@
     {
      "candidat": "Marine Le Pen",
      "parti": "Rassemblement National",
-     "score": 56.2
+     "score": 56.3
     },
     {
      "candidat": "Raphaël Glucksmann",
      "parti": "Place Publique",
-     "score": 43.8
+     "score": 43.7
     }
    ],
    "sondages": [
@@ -2394,161 +2382,9 @@
       "Marine Le Pen": 58.0,
       "Raphaël Glucksmann": 42.0
      }
-    },
-    {
-     "institut": "Elabe",
-     "commanditaire": "BFMTV, La Tribune Dimanche",
-     "terrain": "2026-11-12/2026-11-13",
-     "echantillon": "1500",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10375-pres-iv-elabe-14-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 55.0,
-      "Raphaël Glucksmann": 45.0
-     }
     }
    ],
    "id": "T2-002"
-  },
-  {
-   "tour": 2,
-   "candidats_testes": [
-    "Marine Le Pen",
-    "Édouard Philippe"
-   ],
-   "nb_sondages": 9,
-   "premier_terrain": "2026-11-12",
-   "dernier_terrain": "2026-12-16",
-   "instituts": [
-    "Elabe",
-    "Ifop",
-    "Odoxa",
-    "OpinionWay",
-    "YouGov"
-   ],
-   "moyenne": [
-    {
-     "candidat": "Marine Le Pen",
-     "parti": "Rassemblement National",
-     "score": 56.3
-    },
-    {
-     "candidat": "Édouard Philippe",
-     "parti": "Horizons",
-     "score": 43.7
-    }
-   ],
-   "sondages": [
-    {
-     "institut": "Ifop",
-     "commanditaire": "LCI, Le Figaro, Sud Radio",
-     "terrain": "2026-12-14/2026-12-16",
-     "echantillon": "1703",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 57.0,
-      "Édouard Philippe": 43.0
-     }
-    },
-    {
-     "institut": "YouGov",
-     "commanditaire": "",
-     "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
-     "scores": {
-      "Marine Le Pen": 58.0,
-      "Édouard Philippe": 42.0
-     }
-    },
-    {
-     "institut": "Elabe",
-     "commanditaire": "BFMTV, La Tribune Dimanche",
-     "terrain": "2026-12-10/2026-12-11",
-     "echantillon": "1506",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 56.0,
-      "Édouard Philippe": 44.0
-     }
-    },
-    {
-     "institut": "Ifop",
-     "commanditaire": "LCI, Sud Radio",
-     "terrain": "2026-12-07/2026-12-09",
-     "echantillon": "2020",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10423-pres-iv-ifop-lci-10-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 57.0,
-      "Édouard Philippe": 43.0
-     }
-    },
-    {
-     "institut": "Odoxa",
-     "commanditaire": "Public Sénat, La Presse Régionale, Le Nouvel Obs",
-     "terrain": "2026-12-02/2026-12-03",
-     "echantillon": "1302",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10419-pres-iv-odoxa-8-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 53.5,
-      "Édouard Philippe": 46.5
-     }
-    },
-    {
-     "institut": "Ifop",
-     "commanditaire": "LCI, Le Figaro, Sud Radio",
-     "terrain": "2026-11-27/2026-11-30",
-     "echantillon": "1820",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10405-pres-iv-ifop-1er-decembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 57.0,
-      "Édouard Philippe": 43.0
-     }
-    },
-    {
-     "institut": "OpinionWay",
-     "commanditaire": "CNews",
-     "terrain": "2026-11-25/2026-11-26",
-     "echantillon": "1020",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10400-pres-iv-vague-5-opinionway-26-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 59.0,
-      "Édouard Philippe": 41.0
-     }
-    },
-    {
-     "institut": "YouGov",
-     "commanditaire": "Le HuffPost",
-     "terrain": "2026-11-12/2026-11-17",
-     "echantillon": "1030",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10382-pres-iv-yougov-le-huffpost-19-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 54.0,
-      "Édouard Philippe": 46.0
-     }
-    },
-    {
-     "institut": "Elabe",
-     "commanditaire": "BFMTV, La Tribune Dimanche",
-     "terrain": "2026-11-12/2026-11-13",
-     "echantillon": "1500",
-     "notice": "https://www.commission-des-sondages.fr/notices/ (10375-pres-iv-elabe-14-novembre.pdf)",
-     "source": "Mieux Voter",
-     "scores": {
-      "Marine Le Pen": 55.0,
-      "Édouard Philippe": 45.0
-     }
-    }
-   ],
-   "id": "T2-003"
   },
   {
    "tour": 2,
@@ -2686,6 +2522,134 @@
      "scores": {
       "David Lisnard": 45.0,
       "Marine Le Pen": 55.0
+     }
+    }
+   ],
+   "id": "T2-003"
+  },
+  {
+   "tour": 2,
+   "candidats_testes": [
+    "Marine Le Pen",
+    "Édouard Philippe"
+   ],
+   "nb_sondages": 8,
+   "premier_terrain": "2026-11-12",
+   "dernier_terrain": "2026-12-16",
+   "instituts": [
+    "Elabe",
+    "Ifop",
+    "Odoxa",
+    "OpinionWay",
+    "YouGov"
+   ],
+   "moyenne": [
+    {
+     "candidat": "Marine Le Pen",
+     "parti": "Rassemblement National",
+     "score": 56.4
+    },
+    {
+     "candidat": "Édouard Philippe",
+     "parti": "Horizons",
+     "score": 43.6
+    }
+   ],
+   "sondages": [
+    {
+     "institut": "Ifop",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
+     "terrain": "2026-12-14/2026-12-16",
+     "echantillon": "1703",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10434-pres-iv-ifop-16-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 57.0,
+      "Édouard Philippe": 43.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "",
+     "terrain": "2026-12-09/2026-12-15",
+     "echantillon": "1045",
+     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+     "source": "Sondax",
+     "scores": {
+      "Marine Le Pen": 58.0,
+      "Édouard Philippe": 42.0
+     }
+    },
+    {
+     "institut": "Elabe",
+     "commanditaire": "BFMTV, La Tribune Dimanche",
+     "terrain": "2026-12-10/2026-12-11",
+     "echantillon": "1506",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 56.0,
+      "Édouard Philippe": 44.0
+     }
+    },
+    {
+     "institut": "Ifop",
+     "commanditaire": "LCI, Sud Radio",
+     "terrain": "2026-12-07/2026-12-09",
+     "echantillon": "2020",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10423-pres-iv-ifop-lci-10-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 57.0,
+      "Édouard Philippe": 43.0
+     }
+    },
+    {
+     "institut": "Odoxa",
+     "commanditaire": "Public Sénat, La Presse Régionale, Le Nouvel Obs",
+     "terrain": "2026-12-02/2026-12-03",
+     "echantillon": "1302",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10419-pres-iv-odoxa-8-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 53.5,
+      "Édouard Philippe": 46.5
+     }
+    },
+    {
+     "institut": "Ifop",
+     "commanditaire": "LCI, Le Figaro, Sud Radio",
+     "terrain": "2026-11-27/2026-11-30",
+     "echantillon": "1820",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10405-pres-iv-ifop-1er-decembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 57.0,
+      "Édouard Philippe": 43.0
+     }
+    },
+    {
+     "institut": "OpinionWay",
+     "commanditaire": "CNews",
+     "terrain": "2026-11-25/2026-11-26",
+     "echantillon": "1020",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10400-pres-iv-vague-5-opinionway-26-novembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 59.0,
+      "Édouard Philippe": 41.0
+     }
+    },
+    {
+     "institut": "YouGov",
+     "commanditaire": "Le HuffPost",
+     "terrain": "2026-11-12/2026-11-17",
+     "echantillon": "1030",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10382-pres-iv-yougov-le-huffpost-19-novembre.pdf)",
+     "source": "Mieux Voter",
+     "scores": {
+      "Marine Le Pen": 54.0,
+      "Édouard Philippe": 46.0
      }
     }
    ],
