@@ -1,6 +1,6 @@
 {
  "mise_a_jour": "2026-12-25",
- "empreinte": "bbbe8589ef477bb7",
+ "empreinte": "e79f2f88a4ed0314",
  "sources_en_ligne": [
   "Mieux Voter",
   "Sondax"
@@ -114,11 +114,11 @@
    "sondages": [
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 4.0,
       "David Lisnard": 14.0,
@@ -757,11 +757,11 @@
    "sondages": [
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 4.0,
       "David Lisnard": 15.0,
@@ -840,9 +840,9 @@
     "Éric Zemmour",
     "Dominique de Villepin",
     "Fabien Roussel",
-    "Nathalie Arthaud",
     "Nicolas Dupont-Aignan",
-    "Teddy Riner"
+    "Teddy Riner",
+    "Nathalie Arthaud"
    ],
    "nb_sondages": 3,
    "premier_terrain": "2026-12-02",
@@ -903,11 +903,6 @@
      "score": 1.0
     },
     {
-     "candidat": "Nathalie Arthaud",
-     "parti": "Lutte Ouvrière",
-     "score": 1.0
-    },
-    {
      "candidat": "Nicolas Dupont-Aignan",
      "parti": "Debout la France",
      "score": 1.0
@@ -916,6 +911,11 @@
      "candidat": "Teddy Riner",
      "parti": "Sans étiquette",
      "score": 1.0
+    },
+    {
+     "candidat": "Nathalie Arthaud",
+     "parti": "Lutte Ouvrière",
+     "score": 0.8
     }
    ],
    "sondages": [
@@ -944,11 +944,11 @@
     },
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "CNews",
      "terrain": "2026-12-14/2026-12-15",
      "echantillon": "1032",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10433-pres-iv-opinionway-cnews-15-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Bruno Retailleau": 3.0,
       "David Lisnard": 18.0,
@@ -957,7 +957,7 @@
       "Gabriel Attal": 2.0,
       "Jean-Luc Mélenchon": 19.0,
       "Marine Le Pen": 32.0,
-      "Nathalie Arthaud": 1.0,
+      "Nathalie Arthaud": 0.5,
       "Nicolas Dupont-Aignan": 1.0,
       "Raphaël Glucksmann": 12.0,
       "Teddy Riner": 1.0,
@@ -1214,11 +1214,11 @@
    "sondages": [
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 17.0,
       "Dominique de Villepin": 4.0,
@@ -1693,11 +1693,11 @@
     },
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Jean-Luc Mélenchon": 33.0,
       "Marine Le Pen": 67.0
@@ -1705,11 +1705,11 @@
     },
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "CNews",
      "terrain": "2026-12-14/2026-12-15",
      "echantillon": "1032",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10433-pres-iv-opinionway-cnews-15-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Jean-Luc Mélenchon": 32.0,
       "Marine Le Pen": 68.0
@@ -1846,11 +1846,11 @@
     },
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 47.0,
       "Marine Le Pen": 53.0
@@ -1858,11 +1858,11 @@
     },
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "CNews",
      "terrain": "2026-12-14/2026-12-15",
      "echantillon": "1032",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10433-pres-iv-opinionway-cnews-15-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "David Lisnard": 51.0,
       "Marine Le Pen": 49.0
@@ -1986,11 +1986,11 @@
     },
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 56.0,
       "Raphaël Glucksmann": 44.0
@@ -1998,11 +1998,11 @@
     },
     {
      "institut": "OpinionWay",
-     "commanditaire": "",
+     "commanditaire": "CNews",
      "terrain": "2026-12-14/2026-12-15",
      "echantillon": "1032",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
-     "source": "Sondax",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10433-pres-iv-opinionway-cnews-15-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 55.0,
       "Raphaël Glucksmann": 45.0
@@ -2114,11 +2114,11 @@
     },
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Marine Le Pen": 58.0,
       "Édouard Philippe": 42.0
@@ -2215,11 +2215,11 @@
    "sondages": [
     {
      "institut": "YouGov",
-     "commanditaire": "",
+     "commanditaire": "Le HuffPost",
      "terrain": "2026-12-09/2026-12-15",
-     "echantillon": "1045",
-     "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-     "source": "Sondax",
+     "echantillon": "1135",
+     "notice": "https://www.commission-des-sondages.fr/notices/ (10436-pres-iv-yougov-le-huffpost-17-decembre.pdf)",
+     "source": "Mieux Voter",
      "scores": {
       "Gabriel Attal": 40.0,
       "Marine Le Pen": 60.0
